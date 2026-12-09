@@ -1,2 +1,2 @@
 <?php
-const APP_VERSION = '2.0.84';
+const APP_VERSION = '2.0.85';
